@@ -78,7 +78,50 @@ const prompts=[
 '¿Cómo puedo cuidar de mí sin dejar de comprometerme con los demás?'
 ]
 ];
-const photos=[['Mi horizonte','✦','El futuro profesional como camino abierto, no como una identidad ya terminada.'],['Mi brújula','⌖','Los principios que orientarán decisiones: equidad, escucha y autonomía.'],['Mi mirada','◉','Observar el contexto, las barreras y las posibilidades detrás de cada situación.'],['Mi mochila','◇','Los aprendizajes que llevo conmigo y los que aún debo adquirir.']];
+const photos=[
+[
+'Un despacho con las puertas abiertas',
+'🚪',
+'Un lugar donde sentirse escuchado.',
+'linear-gradient(135deg,#dce8df,#f3eee4)',
+'Esta imagen representa mi deseo de construir un espacio de orientación accesible y cercano. Un despacho no debería ser únicamente un lugar de intervención, sino también de prevención, confianza y acompañamiento. Quiero que el alumnado sepa que puede acudir a mí antes de que sus dificultades se conviertan en problemas mayores.'
+],
+[
+'Más allá del aula',
+'🏫',
+'La escuela como espacio de transformación social.',
+'linear-gradient(135deg,#e7dff0,#f4eee6)',
+'Un centro educativo no es una realidad aislada. En él confluyen diferentes historias, culturas, condiciones socioeconómicas y modelos familiares. Como futura orientadora, quiero comprender estas circunstancias y evitar reducir la realidad educativa a lo que sucede exclusivamente dentro del aula.'
+],
+[
+'Diferentes, pero juntos',
+'🧩',
+'La diversidad como oportunidad educativa.',
+'linear-gradient(135deg,#e2e9db,#f5e8d5)',
+'No concibo la inclusión como una adaptación excepcional destinada únicamente a determinados estudiantes. Aspiro a contribuir a una escuela que reconozca la diversidad como parte de su propia identidad. La igualdad de oportunidades requiere identificar barreras y proporcionar respuestas ajustadas a las necesidades de cada persona.'
+],
+[
+'Una mesa, muchas miradas',
+'🤝',
+'La importancia del trabajo en equipo.',
+'linear-gradient(135deg,#f0dfe4,#e8e1ef)',
+'Esta mesa simboliza la colaboración entre alumnado, familias, profesorado y profesionales de la orientación. Ninguna intervención educativa debería construirse desde una única perspectiva. Mi reto será favorecer el diálogo, compartir responsabilidades y comprender puntos de vista diferentes al mío.'
+],
+[
+'Nunca dejar de aprender',
+'📖',
+'Una identidad profesional en construcción.',
+'linear-gradient(135deg,#f0e5cf,#f8f3e7)',
+'Mi formación no terminará cuando finalice el máster. Cada experiencia profesional podrá convertirse en una oportunidad para revisar mis conocimientos, cuestionar mis decisiones y mejorar mi práctica. Quiero mantener una actitud investigadora, crítica y abierta al cambio.'
+],
+[
+'Mi horizonte',
+'🌅',
+'El futuro profesional como camino abierto.',
+'linear-gradient(135deg,#dcd4ed,#f2d9c8)',
+'El horizonte representa todo aquello que todavía me queda por descubrir. No sé exactamente qué situaciones encontraré en 2032, pero sí puedo comenzar a construir los principios que orientarán mis decisiones. Mi objetivo no es convertirme en una profesional perfecta, sino en una orientadora consciente, comprometida y capaz de seguir aprendiendo.'
+]
+];
 const episodes=[['Mirar más allá','Sociedad, Familia y Educación','Una escena ficticia: en una reunión, las expectativas familiares y la realidad social condicionan una decisión académica. La mirada de la orientadora se amplía al contexto.','¿Qué desigualdades pueden limitar las posibilidades del alumnado?'],['Aprender de otra manera','Desarrollo, Aprendizaje y Educación','Una escena ficticia: un equipo docente revisa las formas de participación de una alumna, dejando de interpretar sus dificultades como falta de esfuerzo.','¿Cómo traducir lo aprendido en apoyos inclusivos?'],['Acompañar en red','Procesos y Contextos Educativos','Una escena ficticia: la orientadora coordina a tutores, familia y alumnado para construir una respuesta educativa compartida.','¿Qué responsabilidad tengo en una actuación coordinada?']];
 const files=[['Plan de actuación tutorial y orientación','Esquema de trabajo: objetivos, destinatarios, responsables, calendario, seguimiento y evaluación.','Pendiente de contrastar con el POAT y normativa aplicable.'],['Mapa de recursos y coordinación','Equipo directivo, tutores, departamento de orientación, familias y recursos externos. Definir mecanismos de comunicación y seguimiento.','Completar con recursos reales del contexto seleccionado.'],['Guía de entrevista','Preparar la acogida, formular preguntas abiertas, acordar objetivos, registrar lo necesario y planificar seguimiento.','Modelo provisional; adaptar según cada situación.'],['Inclusión y respuesta educativa','Identificar barreras, planificar apoyos, coordinar actuaciones y valorar participación y progreso.','Añadir referencias normativas verificadas.']];
 const refs=[['Perspectiva ecológica','Relaciones entre contextos de desarrollo, familia, escuela y sociedad.'],['Desarrollo y aprendizaje','Construcción de identidad, motivación, interacción y aprendizaje.'],['Inclusión educativa','Participación, equidad, barreras y diseño flexible de apoyos.'],['Organización escolar','Orientación, tutoría, coordinación y actuación institucional.']];
