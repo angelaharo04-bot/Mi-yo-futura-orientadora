@@ -449,3 +449,201 @@
   color: #96899f;
   margin: 20px 0;
 }
+/* HORIZONTE FILMS */
+
+.films-page {
+  background: #171622;
+  color: #ffffff;
+  min-height: 100%;
+}
+
+.films-page .app-header {
+  background: #171622;
+  color: #ffffff;
+}
+
+.films-page .page-title {
+  color: #ffffff;
+  font-family: inherit;
+  font-weight: 800;
+}
+
+.films-page .page-desc {
+  color: #bdb5ce;
+}
+
+.film-featured {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  margin: 18px 0 25px;
+  background: #242131;
+}
+
+.film-poster {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-image: url("80380D96-74C2-471F-A4D1-5042F762D8B6.png");
+  background-size: 300% 200%;
+  background-repeat: no-repeat;
+  background-color: #302939;
+  border-radius: 15px;
+}
+
+.film-poster-0 {
+  background-position: 0% 0%;
+}
+
+.film-poster-1 {
+  background-position: 50% 0%;
+}
+
+.film-poster-2 {
+  background-position: 100% 0%;
+}
+
+.film-poster-3 {
+  background-position: 0% 100%;
+}
+
+.film-poster-4 {
+  background-position: 50% 100%;
+}
+
+.film-poster-5 {
+  background-position: 100% 100%;
+}
+
+.film-featured-content {
+  position: relative;
+  padding: 45px 20px 20px;
+  margin-top: -95px;
+  background: linear-gradient(transparent, #201d2c 45%);
+}
+
+.film-featured-content small {
+  color: #d3b9eb;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.film-featured-content h2 {
+  font-size: 32px;
+  line-height: 1.1;
+  margin: 12px 0;
+  color: white;
+}
+
+.film-featured-content p {
+  color: #ded8e8;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.film-play {
+  display: block;
+  width: 100%;
+  background: #d9c6eb;
+  color: #30253e;
+  border: none;
+  border-radius: 10px;
+  padding: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.film-section-title {
+  color: #ffffff;
+  font-size: 18px;
+  margin: 24px 0 15px;
+}
+
+.film-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.film-item {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  background: #262333;
+  color: #ffffff;
+  border: 1px solid #383345;
+  border-radius: 13px;
+  overflow: hidden;
+  padding: 0;
+  cursor: pointer;
+}
+
+.film-item .film-poster {
+  border-radius: 0;
+}
+
+.film-caption {
+  padding: 12px;
+}
+
+.film-caption small {
+  display: block;
+  color: #c3a9df;
+  font-size: 9px;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+.film-caption strong {
+  display: block;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.film-description {
+  padding: 18px;
+  margin-top: 15px;
+  background: #252232;
+  border: 1px solid #41384e;
+  border-radius: 15px;
+}
+
+.film-description h3,
+.film-question h3 {
+  color: #d9c2ee;
+  font-size: 17px;
+  margin: 0 0 12px;
+}
+
+.film-description p,
+.film-question p {
+  color: #e0dbe7;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.film-question {
+  background: #332940;
+  padding: 18px;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+.film-question textarea {
+  box-sizing: border-box;
+  width: 100%;
+  background: #211d2b;
+  color: #ffffff;
+  border: 1px solid #78648f;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 15px;
+}
+
+.film-disclaimer {
+  color: #bdb0cb;
+  text-align: center;
+  font-size: 11px;
+  margin: 20px 0;
+}
