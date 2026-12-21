@@ -329,3 +329,123 @@
   border-radius: 14px;
   min-height: 200px;
 }
+/* DISEÑO DE LA GALERÍA FOTOGRÁFICA */
+
+.gallery-page {
+  background: #f7f4f8;
+  min-height: 100%;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.gallery-item {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid #e6deeb;
+  border-radius: 16px;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 12px #82709612;
+}
+
+.gallery-photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-image: url("716E6339-2212-4384-9B78-1DE0C59D7EE9.png");
+  background-size: 300% 200%;
+  background-repeat: no-repeat;
+  background-color: #e8dfec;
+  border-radius: 18px;
+}
+
+.gallery-item .gallery-photo {
+  border-radius: 0;
+}
+
+.gallery-photo-0 {
+  background-position: 0% 0%;
+}
+
+.gallery-photo-1 {
+  background-position: 50% 0%;
+}
+
+.gallery-photo-2 {
+  background-position: 100% 0%;
+}
+
+.gallery-photo-3 {
+  background-position: 0% 100%;
+}
+
+.gallery-photo-4 {
+  background-position: 50% 100%;
+}
+
+.gallery-photo-5 {
+  background-position: 100% 100%;
+}
+
+.gallery-caption {
+  padding: 12px;
+}
+
+.gallery-caption strong {
+  display: block;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #51445f;
+}
+
+.gallery-caption small {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #81728e;
+}
+
+.gallery-reflection {
+  background: #ffffff;
+  border: 1px solid #e6deeb;
+  border-radius: 18px;
+  padding: 18px;
+  margin-top: 16px;
+}
+
+.gallery-reflection h3 {
+  color: #77628e;
+  font-size: 17px;
+  margin: 0 0 12px;
+}
+
+.gallery-reflection p {
+  color: #51495c;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.gallery-reflection textarea {
+  width: 100%;
+  box-sizing: border-box;
+  background: #faf7fc;
+  border: 1px solid #ded3e8;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.gallery-date {
+  text-align: center;
+  font-size: 11px;
+  color: #96899f;
+  margin: 20px 0;
+}
