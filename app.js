@@ -195,6 +195,33 @@ h=h.replace('<div class="card">',tarjetas+'<div class="card">');
  if(current==='notes'){
  if(sub===null)h=header(current,'Mis notas','Un espacio para conectar los aprendizajes con mi propia identidad.')+prompts.map((p,i)=>row(p[0],data.notes[i]?'Reflexión guardada':p[1],'detail',i,'notes')).join('')+'<p class="muted">Las reflexiones están vacías a propósito: deben recoger tu propia voz.</p>';
  else{const p=prompts[sub];h=header(current,p[0],p[1])+'<textarea class="note-input" data-field="notes" data-index="'+sub+'" placeholder="Escribe aquí tu reflexión personal…">'+esc(data.notes[sub]||'')+'</textarea><p class="muted">Guardado automático en este navegador.</p>'}}
+ if(current==='notes'){
+
+h=h.replace('<div class="app-page">','<div class="app-page notes-page">');
+
+if(sub!==null){
+
+const nota=prompts[sub];
+
+const reflexion=`
+<div class="notes-paper">
+<div class="notes-date">21 de diciembre de 2032</div>
+<div class="notes-label">REFLEXIÓN PERSONAL · BORRADOR</div>
+<p>${esc(nota[2])}</p>
+<div class="notes-signature">Ángela · Mi horizonte</div>
+</div>
+
+<div class="notes-question">
+<strong>Para seguir reflexionando...</strong>
+<p>${esc(nota[3])}</p>
+</div>
+`;
+
+h=h.replace('<textarea',reflexion+'<textarea');
+
+}
+
+}
  if(current==='gallery'){
  if(sub===null)h=header(current,'Lo que me llevo','Cuatro imágenes simbólicas de una identidad en construcción.')+'<div class="gallery">'+photos.map((p,i)=>'<button class="photo" data-action="detail" data-index="'+i+'"><div class="photo-visual">'+p[1]+'</div><strong>'+p[0]+'</strong></button>').join('')+'</div><p class="muted">Símbolos propuestos, no fotografías de experiencias personales.</p>';
  else{const p=photos[sub];h=header(current,p[0],p[2])+'<div class="photo-visual" style="border-radius:18px;height:200px">'+p[1]+'</div><div class="label">¿Qué significa para mí?</div><textarea class="note-input" data-field="gallery" data-index="'+sub+'" placeholder="Tu significado personal…">'+esc(data.gallery[sub]||'')+'</textarea>'}}
