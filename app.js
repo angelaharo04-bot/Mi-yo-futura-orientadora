@@ -968,6 +968,8 @@ avatar.style.border='2px solid white';
 h=plantilla.innerHTML;
 
 }
+window.horizonteOpen=(id,detail)=>open(id,detail);
+h=h.replace(/onclick="open\(/g,'onclick="window.horizonteOpen(');
  set(h+'</div>',current==='series'?'series-mode':'');
 }
 function download(name,content){const a=document.createElement('a');const u=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),500)}
