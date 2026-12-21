@@ -34,7 +34,50 @@ const agenda=[
 ['13:15','Educar para convivir','Trabajaría junto al equipo educativo en la prevención de conflictos, la promoción de la igualdad, el respeto a la diversidad y el desarrollo de una convivencia positiva. No esperaría a que aparecieran los problemas para intervenir.','Sala de convivencia'],
 ['14:00','Aprender de mi propia práctica','Reservaría un momento para revisar mis actuaciones, reconocer mis limitaciones y valorar qué podría mejorar. Entiendo mi futuro profesional como un proceso de aprendizaje permanente en el que también habrá dudas, errores y oportunidades de crecimiento.','Mi espacio de reflexión']
 ];
-const prompts=[['Mi pensar','¿Qué aprendizajes del máster me ayudan a comprender la realidad educativa? ¿Qué supuestos necesito cuestionar?'],['Mi sentir','¿Qué me mueve hacia la orientación? ¿Qué dudas y emociones aparecen al imaginar mi futuro?'],['Mi hacer','¿Qué actuaciones concretas quiero desarrollar? ¿Qué competencias necesito fortalecer?']];
+const prompts=[
+[
+'La orientadora que quiero ser',
+'Identidad profesional y valores',
+'Me gustaría ser una orientadora cercana, accesible y comprometida con las personas. No quiero que mi despacho sea únicamente un lugar al que acudir cuando existe un problema, sino un espacio de confianza, escucha y acompañamiento. Aspiro a comprender al alumnado más allá de sus calificaciones, teniendo en cuenta su historia, sus circunstancias y sus posibilidades.',
+'¿Qué valores quiero que definan mi identidad profesional?'
+],
+[
+'Lo que nadie me enseñó sobre orientar',
+'Dudas, inseguridades y retos',
+'Me preocupa encontrarme con situaciones para las que no tenga una respuesta inmediata. La formación académica es imprescindible, pero también necesitaré desarrollar habilidades comunicativas, sensibilidad y capacidad para gestionar la incertidumbre. No considero que pedir ayuda sea una debilidad, sino una muestra de responsabilidad profesional.',
+'¿Qué inseguridades necesito seguir trabajando?'
+],
+[
+'Mi pensar, mi sentir y mi hacer',
+'De la teoría a la práctica',
+'Comprender el desarrollo y el aprendizaje no es suficiente si ignoro el contexto social y familiar del alumnado. Del mismo modo, conocer la organización escolar resulta insuficiente si no comprendo las necesidades de quienes forman parte de ella. Quiero integrar los aprendizajes de las tres asignaturas del máster en una práctica coherente que conecte conocimiento, sensibilidad y acción educativa.',
+'¿Cómo puedo transformar mis aprendizajes en actuaciones concretas?'
+],
+[
+'Errores que no quiero cometer',
+'Autocrítica profesional',
+'Quiero evitar las etiquetas, los juicios precipitados, las intervenciones descontextualizadas y las decisiones tomadas sin escuchar al alumnado. También debo cuestionar mis propias expectativas, porque mis creencias pueden condicionar las oportunidades que ofrezco a otras personas. La orientación exige revisar continuamente la propia mirada.',
+'¿Qué prejuicios o creencias personales necesito cuestionar?'
+],
+[
+'Mis líneas rojas',
+'Ética y responsabilidad',
+'Mi práctica profesional debería estar guiada por la dignidad, la equidad, el respeto a la diversidad, la confidencialidad dentro de sus límites y la protección del alumnado. No quiero imponer mis valores personales ni sustituir la capacidad de decisión de otras personas. Defender una educación inclusiva implica actuar también cuando resulta incómodo.',
+'¿Qué principios no estaría dispuesta a renunciar a defender?'
+],
+[
+'Lo que todavía necesito aprender',
+'Formación permanente',
+'Finalizar el máster no supondrá terminar mi formación. Necesitaré seguir aprendiendo sobre evaluación psicopedagógica, orientación académica y profesional, inclusión, convivencia, coordinación docente y acompañamiento familiar. Mi identidad profesional no será algo definitivo, sino una construcción que evolucionará con el tiempo.',
+'¿Qué competencias profesionales quiero seguir desarrollando?'
+],
+[
+'Recordatorios para los días difíciles',
+'Autocuidado profesional',
+'No podré resolver todas las dificultades ni asumir individualmente toda la responsabilidad del bienestar escolar. Necesitaré establecer límites, compartir responsabilidades, pedir apoyo y cuidar mi propio equilibrio emocional. Para acompañar a otras personas de manera sostenible, también debo aprender a cuidarme.',
+'¿Cómo puedo cuidar de mí sin dejar de comprometerme con los demás?'
+]
+];
 const photos=[['Mi horizonte','✦','El futuro profesional como camino abierto, no como una identidad ya terminada.'],['Mi brújula','⌖','Los principios que orientarán decisiones: equidad, escucha y autonomía.'],['Mi mirada','◉','Observar el contexto, las barreras y las posibilidades detrás de cada situación.'],['Mi mochila','◇','Los aprendizajes que llevo conmigo y los que aún debo adquirir.']];
 const episodes=[['Mirar más allá','Sociedad, Familia y Educación','Una escena ficticia: en una reunión, las expectativas familiares y la realidad social condicionan una decisión académica. La mirada de la orientadora se amplía al contexto.','¿Qué desigualdades pueden limitar las posibilidades del alumnado?'],['Aprender de otra manera','Desarrollo, Aprendizaje y Educación','Una escena ficticia: un equipo docente revisa las formas de participación de una alumna, dejando de interpretar sus dificultades como falta de esfuerzo.','¿Cómo traducir lo aprendido en apoyos inclusivos?'],['Acompañar en red','Procesos y Contextos Educativos','Una escena ficticia: la orientadora coordina a tutores, familia y alumnado para construir una respuesta educativa compartida.','¿Qué responsabilidad tengo en una actuación coordinada?']];
 const files=[['Plan de actuación tutorial y orientación','Esquema de trabajo: objetivos, destinatarios, responsables, calendario, seguimiento y evaluación.','Pendiente de contrastar con el POAT y normativa aplicable.'],['Mapa de recursos y coordinación','Equipo directivo, tutores, departamento de orientación, familias y recursos externos. Definir mecanismos de comunicación y seguimiento.','Completar con recursos reales del contexto seleccionado.'],['Guía de entrevista','Preparar la acogida, formular preguntas abiertas, acordar objetivos, registrar lo necesario y planificar seguimiento.','Modelo provisional; adaptar según cada situación.'],['Inclusión y respuesta educativa','Identificar barreras, planificar apoyos, coordinar actuaciones y valorar participación y progreso.','Añadir referencias normativas verificadas.']];
