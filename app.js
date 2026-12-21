@@ -144,7 +144,7 @@ const apartados=[
 ['🌱 Mi compromiso de mejora',d[4]]
 ];
 
-const tarjetas=apartados.map(x=>'<div class="card"><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>').join('');
+const tarjetas=apartados.map((x,i)=>'<div class="card agenda-detail agenda-detail-'+i+'"><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>').join('');
 
 h=h.replace('<div class="card">',tarjetas+'<div class="card">');
 
