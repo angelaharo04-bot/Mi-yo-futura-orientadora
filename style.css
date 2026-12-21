@@ -647,3 +647,218 @@
   font-size: 11px;
   margin: 20px 0;
 }
+/* VOCES DEL HORIZONTE - PODCAST */
+
+.podcast-page {
+  background: #f3f5ef;
+  min-height: 100%;
+}
+
+.podcast-cover {
+  background: linear-gradient(145deg,#d5e4d6,#e7dfee);
+  border-radius: 24px;
+  padding: 28px 20px;
+  text-align: center;
+  margin: 20px 0;
+  color: #43574a;
+  box-shadow: 0 8px 20px #83978a25;
+}
+
+.podcast-mic {
+  font-size: 55px;
+  line-height: 1.5;
+  margin: 8px auto 16px;
+  width: 100px;
+  height: 100px;
+  display: grid;
+  place-items: center;
+  background: #ffffff65;
+  border-radius: 50%;
+  border: 2px solid #ffffff90;
+}
+
+.podcast-cover small {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.podcast-cover h2 {
+  font-family: Georgia,serif;
+  font-size: 30px;
+  font-weight: 500;
+  margin: 14px 0;
+}
+
+.podcast-cover p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.podcast-cover span {
+  display: inline-block;
+  background: #ffffff80;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+.podcast-section {
+  color: #43574a;
+  font-size: 19px;
+  margin: 24px 0 15px;
+}
+
+.podcast-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid #dfe5dc;
+  border-radius: 18px;
+  padding: 12px;
+  gap: 12px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.podcast-icon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+}
+
+.podcast-color-0 {
+  background: #d7e5d7;
+}
+
+.podcast-color-1 {
+  background: #e4dcef;
+}
+
+.podcast-color-2 {
+  background: #f0dce3;
+}
+
+.podcast-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.podcast-info small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #8c8299;
+  margin-bottom: 5px;
+}
+
+.podcast-info strong {
+  display: block;
+  font-size: 14px;
+  color: #443d4f;
+  margin-bottom: 6px;
+}
+
+.podcast-info span {
+  display: block;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #817889;
+}
+
+.podcast-arrow {
+  color: #8e9f8c;
+  font-size: 25px;
+}
+
+.podcast-episode {
+  padding: 28px 18px;
+  border-radius: 22px;
+  text-align: center;
+  color: #51465d;
+}
+
+.podcast-episode small {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.podcast-episode h2 {
+  font-family: Georgia,serif;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.podcast-episode p {
+  font-size: 13px;
+}
+
+.podcast-player {
+  background: #ffffff;
+  padding: 18px 12px;
+  border: 1px solid #ddd7e5;
+  border-radius: 18px;
+  margin-top: 18px;
+}
+
+.podcast-player audio {
+  width: 100%;
+}
+
+.podcast-player small {
+  display: block;
+  text-align: center;
+  color: #94899d;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+.podcast-transcript {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  margin-top: 18px;
+  border: 1px solid #e4dfe8;
+}
+
+.podcast-transcript h3 {
+  color: #75618b;
+  font-size: 17px;
+  margin: 0 0 12px;
+}
+
+.podcast-transcript p {
+  color: #554e60;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.podcast-reflection {
+  background: #e1eadf;
+  border-left: 4px solid #95ae94;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 18px 0;
+}
+
+.podcast-reflection h3 {
+  color: #526a54;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.podcast-reflection p {
+  color: #526a54;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.8;
+  margin: 0;
+}
