@@ -57,3 +57,29 @@
   background: #cce4d0;
   border-color: #83aa8a;
 }
+
+/* Fotografías de los contactos */
+
+.contact-avatar {
+  background-image: url("contactos.png");
+  background-size: 300% 100%;
+  background-repeat: no-repeat;
+  color: transparent !important;
+  border: 2px solid #ffffff;
+}
+
+.contact-0 {
+  background-position: left center;
+}
+
+.contact-1 {
+  background-position: center center;
+}
+
+.contact-2 {
+  background-position: right center;
+}
+
+.app-page:has(.bubble) .app-header {
+  border-radius: 12px 12px 0 0;
+}
