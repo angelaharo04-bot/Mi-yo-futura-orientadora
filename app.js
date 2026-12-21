@@ -366,6 +366,77 @@ h=h.replace('<div class="app-page">','<div class="app-page gallery-page">');
  if(current==='series'){
  if(sub===null)h=header(current,'Horizonte Films','Una colección original de relatos educativos.')+'<div class="series-hero"><small>MINISERIE · TEMPORADA 1</small><h2>La orientadora<br>que aún no soy</h2></div><div class="label">Episodios · Relatos escritos</div>'+episodes.map((e,i)=>'<button class="episode" data-action="detail" data-index="'+i+'"><strong>'+String(i+1).padStart(2,'0')+' · '+e[0]+'</strong><small>'+e[1]+' · Leer escena</small></button>').join('');
  else{const e=episodes[sub];h=header(current,e[0],e[1])+'<div class="series-hero"><small>EPISODIO '+(sub+1)+'</small><h2>'+e[0]+'</h2></div><div class="episode-text">'+e[2]+'</div><p style="font-size:14px;color:#ddd2e5">'+e[3]+'</p><textarea class="note-input" data-field="episodes" data-index="'+sub+'" placeholder="Mi interpretación…">'+esc(data.episodes[sub]||'')+'</textarea><p class="muted">Relato ficticio; vídeo pendiente de grabación.</p>'}}
+ if(current==='series'){
+
+const poster=i=>`<div class="film-poster film-poster-${i}"></div>`;
+
+if(sub===null){
+
+h=header(current,'HORIZONTE FILMS','Historias que nos invitan a mirar la educación de otra manera.');
+
+h+=`
+<div class="film-featured">
+${poster(5)}
+<div class="film-featured-content">
+<small>COLECCIÓN ORIGINAL · 2032</small>
+<h2>Mi yo futuro</h2>
+<p>Seis historias. Seis aprendizajes. Una identidad profesional en construcción.</p>
+<button type="button" class="film-play" onclick="open('series',0)">Explorar temporada</button>
+</div>
+</div>
+
+<h3 class="film-section-title">Temporada 1 · 6 episodios</h3>
+
+<div class="film-grid">
+${episodes.map((e,i)=>`
+<button type="button" class="film-item" onclick="open('series',${i})">
+${poster(i)}
+<div class="film-caption">
+<small>EPISODIO ${i+1}</small>
+<strong>${esc(e[0])}</strong>
+</div>
+</button>
+`).join('')}
+</div>
+`;
+
+}else{
+
+const e=episodes[sub];
+const campo=h.match(/<textarea\b[\s\S]*?<\/textarea>/);
+
+h=header(current,e[0],e[1])+`
+${poster(sub)}
+
+<div class="film-description">
+<h3>Sinopsis</h3>
+<p>${esc(e[2])}</p>
+</div>
+
+<div class="film-description">
+<h3>Conexión con el máster</h3>
+<p>${esc(e[5])}</p>
+</div>
+
+<div class="film-description">
+<h3>Mi mirada como futura orientadora</h3>
+<p>${esc(e[4])}</p>
+</div>
+
+<div class="film-question">
+<h3>Para seguir reflexionando</h3>
+<p>${esc(e[3])}</p>
+${campo?campo[0]:''}
+</div>
+
+<p class="film-disclaimer">Relato ficticio · Horizonte Films · 2032</p>
+`;
+
+}
+
+h=h.replace('<div class="app-page">','<div class="app-page films-page">');
+
+}
  if(current==='podcast'){h=header(current,'Voces del horizonte','Un espacio para incorporar una reflexión con tu voz.')+'<div class="pod-art"><span>◉</span><strong>Voces del horizonte</strong><small>Orientación educativa</small></div><div class="card"><h3>La orientadora que quiero ser</h3><p>Guion sugerido: qué me trae a la orientación, qué principios quiero defender y qué necesito seguir aprendiendo.</p><small>Grabación no incorporada</small><label class="secondary" for="audioFile" style="cursor:pointer;text-align:center">Seleccionar mi audio</label><input id="audioFile" type="file" accept="audio/*" aria-label="Seleccionar mi audio" style="width:100%;font-size:12px"><div id="audioSlot">'+(audioUrl?'<audio class="audio" controls src="'+audioUrl+'"></audio>':'')+'</div><p class="muted">El archivo se reproduce localmente, no se sube ni se conserva al cerrar la página.</p></div>'}
  if(current==='files'){
  if(sub===null)h=header(current,'Mis archivos','Materiales de trabajo y herramientas profesionales provisionales.')+files.map((f,i)=>row(f[0],'Documento de trabajo · Abrir','detail',i,'files')).join('');
