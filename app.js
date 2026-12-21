@@ -172,7 +172,98 @@ const episodes=[
 'Integración de las tres asignaturas del máster. Identidad profesional, práctica reflexiva y formación permanente.'
 ]
 ];
-const files=[['Plan de actuación tutorial y orientación','Esquema de trabajo: objetivos, destinatarios, responsables, calendario, seguimiento y evaluación.','Pendiente de contrastar con el POAT y normativa aplicable.'],['Mapa de recursos y coordinación','Equipo directivo, tutores, departamento de orientación, familias y recursos externos. Definir mecanismos de comunicación y seguimiento.','Completar con recursos reales del contexto seleccionado.'],['Guía de entrevista','Preparar la acogida, formular preguntas abiertas, acordar objetivos, registrar lo necesario y planificar seguimiento.','Modelo provisional; adaptar según cada situación.'],['Inclusión y respuesta educativa','Identificar barreras, planificar apoyos, coordinar actuaciones y valorar participación y progreso.','Añadir referencias normativas verificadas.']];
+const files=[
+[
+'Plan de acción tutorial',
+'Planificación de actuaciones educativas y orientadoras.',
+'📋',
+'Organizar actuaciones que favorezcan el desarrollo personal, académico, social y profesional del alumnado.',
+[
+'Análisis de necesidades del centro.',
+'Objetivos generales y específicos.',
+'Actuaciones dirigidas al alumnado.',
+'Colaboración con familias y profesorado.',
+'Temporalización y responsables.',
+'Indicadores de evaluación y seguimiento.'
+],
+'La orientación debe ser planificada, preventiva y continua, no limitarse a responder ante dificultades.'
+],
+[
+'Ficha de acogida del alumnado',
+'Primera entrevista y escucha activa.',
+'📝',
+'Conocer las necesidades, expectativas y preocupaciones del estudiante desde una perspectiva integral.',
+[
+'Motivo de la entrevista.',
+'Percepción del propio estudiante.',
+'Fortalezas, intereses y motivaciones.',
+'Necesidades personales y educativas.',
+'Contexto familiar y social relevante.',
+'Acuerdos y próximos pasos.'
+],
+'Antes de interpretar una dificultad, quiero escuchar cómo la experimenta la propia persona.'
+],
+[
+'Entrevista con familias',
+'Guía para construir acuerdos y colaborar.',
+'🤝',
+'Facilitar una comunicación respetuosa entre la familia y el centro educativo.',
+[
+'Motivo de la reunión.',
+'Preocupaciones y expectativas familiares.',
+'Perspectiva del estudiante.',
+'Fortalezas y recursos disponibles.',
+'Acuerdos de colaboración.',
+'Fecha de seguimiento.'
+],
+'Las familias no son observadoras externas del proceso educativo, sino agentes fundamentales de colaboración.'
+],
+[
+'Registro de seguimiento individual',
+'Evaluación continua de las actuaciones.',
+'📊',
+'Valorar la evolución de las necesidades detectadas y ajustar las respuestas educativas.',
+[
+'Objetivos de intervención.',
+'Actuaciones realizadas.',
+'Profesionales implicados.',
+'Indicadores de progreso.',
+'Dificultades encontradas.',
+'Propuestas de mejora.'
+],
+'Una intervención no termina cuando se aplica. Necesita seguimiento, evaluación y revisión.'
+],
+[
+'Guía de observación del aula',
+'Identificación de barreras para el aprendizaje.',
+'🔍',
+'Analizar el contexto educativo para detectar oportunidades de mejora e inclusión.',
+[
+'Participación del alumnado.',
+'Accesibilidad de los materiales.',
+'Diversidad de metodologías.',
+'Interacciones entre iguales.',
+'Expectativas y apoyos docentes.',
+'Barreras detectadas y posibles ajustes.'
+],
+'No quiero centrarme únicamente en lo que le ocurre al alumnado, sino también en lo que podemos transformar del entorno.'
+],
+[
+'Plan de convivencia e inclusión',
+'Prevención, participación y bienestar escolar.',
+'🌱',
+'Contribuir a una cultura escolar basada en el respeto, la igualdad y la participación.',
+[
+'Análisis del clima de convivencia.',
+'Detección de situaciones de exclusión.',
+'Actuaciones preventivas.',
+'Participación de la comunidad educativa.',
+'Estrategias de diálogo y resolución de conflictos.',
+'Evaluación de las medidas adoptadas.'
+],
+'Aspiro a contribuir a una escuela donde todas las personas puedan sentirse seguras, escuchadas y reconocidas.'
+]
+];
 const refs=[['Perspectiva ecológica','Relaciones entre contextos de desarrollo, familia, escuela y sociedad.'],['Desarrollo y aprendizaje','Construcción de identidad, motivación, interacción y aprendizaje.'],['Inclusión educativa','Participación, equidad, barreras y diseño flexible de apoyos.'],['Organización escolar','Orientación, tutoría, coordinación y actuación institucional.']];
 let data={visited:[],notes:{},chat:{},agenda:{},gallery:{},episodes:{},letter:'',refs:{}};try{Object.assign(data,JSON.parse(localStorage.getItem('horizonte2032-v1')||'{}'))}catch{}
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
