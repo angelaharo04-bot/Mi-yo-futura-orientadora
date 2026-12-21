@@ -869,6 +869,72 @@ h=h.replace('<div class="app-page">','<div class="app-page mail-page">');
  if(current==='library'){
  if(sub===null)h=header(current,'Mis referentes','Conceptos para conectar las tres asignaturas. Referencias exactas pendientes de verificar.')+'<input class="field search" id="searchRefs" placeholder="Buscar concepto…" aria-label="Buscar concepto"><div id="libraryRows">'+refs.map((r,i)=>row(r[0],r[1],'detail',i,'library')).join('')+'</div>';
  else{const r=refs[sub];h=header(current,r[0],r[1])+'<div class="card"><h3>Fundamentación pendiente</h3><p>Incorpora aquí un autor o documento que hayas trabajado y una referencia bibliográfica comprobada. No se han inventado citas.</p></div><textarea class="note-input" data-field="refs" data-index="'+sub+'" placeholder="Autor, año, referencia y relación con mi práctica…">'+esc(data.refs[sub]||'')+'</textarea>'}}
+ if(current==='library'){
+
+if(sub===null){
+
+h=header(current,'Mis referentes','Autores que fundamentan mi identidad como orientadora.');
+
+h+=`
+<div class="library-intro">
+<span>📚</span>
+<h2>Mi biblioteca profesional</h2>
+<p>Aprender para comprender. Comprender para transformar.</p>
+<small>6 referentes educativos</small>
+</div>
+
+<div class="library-grid">
+${refs.map((r,i)=>`
+<button type="button" class="library-book library-color-${i}" onclick="open('library',${i})">
+<div class="library-book-icon">📖</div>
+<small>${esc(r[2])}</small>
+<h3>${esc(r[0])}</h3>
+<p>${esc(r[1])}</p>
+</button>
+`).join('')}
+</div>
+`;
+
+}else{
+
+const r=refs[sub];
+
+h=header(current,r[0],r[2])+`
+
+<div class="library-cover library-color-${sub}">
+<span>📖</span>
+<h2>${esc(r[0])}</h2>
+<p>${esc(r[2])}</p>
+</div>
+
+<div class="library-card">
+<h3>💡 Idea fundamental</h3>
+<p>${esc(r[1])}</p>
+</div>
+
+<div class="library-card">
+<h3>📚 Referencia bibliográfica</h3>
+<p>${esc(r[3])}</p>
+<a class="library-link" href="${esc(r[5])}" target="_blank" rel="noopener noreferrer">Consultar fuente ↗</a>
+</div>
+
+<div class="library-reflection">
+<h3>🌱 Conexión con mi futuro profesional</h3>
+<p>${esc(r[4])}</p>
+</div>
+
+<div class="library-card">
+<h3>✍️ Mi reflexión personal</h3>
+<textarea class="note-input" placeholder="¿Cómo puedo trasladar estos aprendizajes a mi práctica profesional?" oninput="data.refs[sub]=this.value;save()">${esc(data.refs[sub]||'')}</textarea>
+<small>Se guarda en este navegador.</small>
+</div>
+`;
+
+}
+
+h=h.replace('<div class="app-page">','<div class="app-page library-page">');
+
+}
  set(h+'</div>',current==='series'?'series-mode':'');
 }
 function download(name,content){const a=document.createElement('a');const u=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),500)}
