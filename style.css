@@ -1098,3 +1098,207 @@
   text-align: center;
   margin: 20px 0;
 }
+/* CORREO - CARTAS ENTRE EL PRESENTE Y EL FUTURO */
+
+.mail-page {
+  background: #f5f0f7;
+  min-height: 100%;
+}
+
+.mail-inbox {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.mail-message {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  gap: 12px;
+  padding: 17px;
+  border-radius: 18px;
+  border: 1px solid #e1d8e9;
+  background: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 4px 12px #8270950d;
+}
+
+.mail-avatar {
+  background: linear-gradient(135deg,#a28db9,#c8b7db);
+  color: #ffffff;
+  font-family: Georgia,serif;
+  font-style: italic;
+  font-size: 25px;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+}
+
+.mail-avatar-present {
+  background: linear-gradient(135deg,#a5bba4,#d0dfca);
+}
+
+.mail-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.mail-info small {
+  display: block;
+  font-size: 9px;
+  color: #9a8ba9;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.mail-info strong {
+  display: block;
+  color: #76648b;
+  font-size: 13px;
+}
+
+.mail-info h3 {
+  color: #40374c;
+  font-size: 16px;
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.mail-info p {
+  color: #93889b;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.mail-sender {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #e9e0f0;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 20px 0;
+}
+
+.mail-sender strong {
+  color: #625071;
+  font-size: 15px;
+}
+
+.mail-sender p {
+  color: #82718f;
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+.mail-sender small {
+  color: #93849f;
+  font-size: 11px;
+}
+
+.mail-letter {
+  background: #fffcf5;
+  border: 1px solid #e8dfd3;
+  border-radius: 9px;
+  padding: 24px 20px;
+  margin-top: 18px;
+  box-shadow: 0 5px 18px #82709516;
+  border-top: 4px solid #bca7ce;
+}
+
+.mail-letter h3 {
+  font-family: Georgia,serif;
+  font-size: 23px;
+  color: #76618a;
+  font-weight: 400;
+  font-style: italic;
+  margin: 0 0 22px;
+}
+
+.mail-letter p {
+  font-family: Georgia,serif;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #554d5c;
+  margin: 0 0 18px;
+}
+
+.mail-signature {
+  font-family: cursive;
+  font-size: 23px;
+  color: #927ca6;
+  font-style: italic;
+  line-height: 1.7;
+  margin-top: 30px;
+  text-align: right;
+}
+
+.mail-reply {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: #a38cb8;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 14px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+
+.mail-compose {
+  background: #ffffff;
+  border: 1px solid #e1d8e9;
+  border-radius: 16px;
+  padding: 18px;
+  margin-top: 20px;
+}
+
+.mail-compose p {
+  color: #71647e;
+  font-size: 13px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ebe4ef;
+}
+
+.mail-compose p:last-child {
+  border: none;
+  padding-bottom: 0;
+}
+
+.mail-writing {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 280px;
+  border: 1px solid #e4d8c8;
+  border-radius: 10px;
+  padding: 12px;
+  background: repeating-linear-gradient(
+    #fffcf5,
+    #fffcf5 29px,
+    #e8dfd3 30px
+  );
+  color: #62536e;
+  font-family: Georgia,serif;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 30px;
+  margin-bottom: 18px;
+  resize: vertical;
+}
+
+.mail-notice {
+  text-align: center;
+  color: #91839e;
+  font-size: 11px;
+  line-height: 1.6;
+  margin: 18px 0;
+}
