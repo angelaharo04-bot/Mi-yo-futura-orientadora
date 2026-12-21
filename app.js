@@ -935,6 +935,39 @@ h=header(current,r[0],r[2])+`
 h=h.replace('<div class="app-page">','<div class="app-page library-page">');
 
 }
+if(current==='messages' && sub===null){
+
+const plantilla=document.createElement('template');
+plantilla.innerHTML=h;
+
+const posiciones=['6%','50%','94%'];
+
+plantilla.content.querySelectorAll('button').forEach(b=>{
+
+const i=chats.findIndex(c=>b.textContent.includes(c.name));
+
+if(i<0)return;
+
+const avatar=b.querySelector('.mini-icon,.icon-tile')||b.firstElementChild;
+
+if(!avatar||!avatar.querySelector('svg'))return;
+
+avatar.innerHTML='';
+avatar.style.width='48px';
+avatar.style.height='48px';
+avatar.style.flexShrink='0';
+avatar.style.borderRadius='50%';
+avatar.style.backgroundImage='url("38AD1168-8DB2-41AE-9698-F6756CFC008A.PNG")';
+avatar.style.backgroundSize='auto 100%';
+avatar.style.backgroundPosition=posiciones[i]+' center';
+avatar.style.backgroundRepeat='no-repeat';
+avatar.style.border='2px solid white';
+
+});
+
+h=plantilla.innerHTML;
+
+}
  set(h+'</div>',current==='series'?'series-mode':'');
 }
 function download(name,content){const a=document.createElement('a');const u=URL.createObjectURL(new Blob([content],{type:'text/plain;charset=utf-8'}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),500)}
