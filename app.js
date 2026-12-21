@@ -60,6 +60,33 @@ else{const c=chats[sub],state=data.chat[sub]||{step:1,choice:null};const tm=n=>{
  if(current==='agenda'){
  if(sub===null)h=header(current,'Martes 21','Agenda imaginaria · Una jornada profesional por descubrir.')+agenda.map((a,i)=>'<button class="list-row time-row" data-action="detail" data-index="'+i+'"><time>'+a[0]+'</time><div><strong>'+a[1]+'</strong><small>'+a[3]+'</small></div><span class="chev">'+(data.agenda[i]?'✓':'›')+'</span></button>').join('');
  else{const a=agenda[sub];h=header(current,a[1],a[0]+' · '+a[3])+'<div class="card"><h3>Actuación posible</h3><p>'+a[2]+'</p></div><div class="label">Mi propuesta de actuación</div><textarea class="note-input" data-field="agenda" data-index="'+sub+'" placeholder="¿Cómo la llevarías a cabo?">'+esc(data.agenda[sub]||'')+'</textarea><p class="muted">Se guarda en este navegador.</p>'}}
+ if(current==='agenda' && sub===null){
+
+const cabecera=header(current,'Martes 21','Agenda imaginaria · Una jornada profesional por descubrir.');
+
+const semana=['LUN','MAR','MIÉ','JUE','VIE','SÁB','DOM'];
+
+const calendario=`
+<div class="agenda-calendar">
+<div class="agenda-month">Diciembre 2032</div>
+<div class="agenda-week">
+${semana.map((dia,i)=>`
+<div class="agenda-day ${i===1?'agenda-today':''}">
+<small>${dia}</small>
+<strong>${20+i}</strong>
+</div>`).join('')}
+</div>
+<div class="agenda-summary">
+<span>Mi jornada profesional</span>
+<strong>6 citas</strong>
+</div>
+</div>`;
+
+if(h.startsWith(cabecera)){
+h=cabecera+calendario+'<div class="agenda-timeline">'+h.slice(cabecera.length)+'</div>';
+}
+
+}
  if(current==='agenda' && sub!==null){
 
 const detallesAgenda=[
