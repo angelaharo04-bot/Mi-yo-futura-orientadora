@@ -122,7 +122,56 @@ const photos=[
 'El horizonte representa todo aquello que todavía me queda por descubrir. No sé exactamente qué situaciones encontraré en 2032, pero sí puedo comenzar a construir los principios que orientarán mis decisiones. Mi objetivo no es convertirme en una profesional perfecta, sino en una orientadora consciente, comprometida y capaz de seguir aprendiendo.'
 ]
 ];
-const episodes=[['Mirar más allá','Sociedad, Familia y Educación','Una escena ficticia: en una reunión, las expectativas familiares y la realidad social condicionan una decisión académica. La mirada de la orientadora se amplía al contexto.','¿Qué desigualdades pueden limitar las posibilidades del alumnado?'],['Aprender de otra manera','Desarrollo, Aprendizaje y Educación','Una escena ficticia: un equipo docente revisa las formas de participación de una alumna, dejando de interpretar sus dificultades como falta de esfuerzo.','¿Cómo traducir lo aprendido en apoyos inclusivos?'],['Acompañar en red','Procesos y Contextos Educativos','Una escena ficticia: la orientadora coordina a tutores, familia y alumnado para construir una respuesta educativa compartida.','¿Qué responsabilidad tengo en una actuación coordinada?']];
+const episodes=[
+[
+'Más allá de las etiquetas',
+'Temporada 1 · Episodio 1',
+'Una alumna comienza a ser considerada problemática por su profesorado. Sin embargo, cuando la orientadora decide escucharla y conocer su contexto, descubre una realidad muy diferente a la que todos imaginaban.',
+'¿Cuántas veces confundimos una dificultad con una característica personal?',
+'Como futura orientadora, quiero aprender a mirar más allá de las etiquetas y cuestionar las expectativas que construimos sobre el alumnado.',
+'Desarrollo, Aprendizaje y Educación. Expectativas docentes, efecto Pigmalión y construcción de la identidad.'
+],
+[
+'Una mochila invisible',
+'Temporada 1 · Episodio 2',
+'Un estudiante que anteriormente participaba en clase comienza a mostrarse distante. Detrás de su comportamiento existen preocupaciones familiares y emocionales que nadie había tenido en cuenta.',
+'¿Qué realidades personales pueden esconderse detrás de una conducta?',
+'Quiero recordar que cada estudiante llega al centro educativo con una historia que no siempre conocemos. Escuchar debe formar parte de cualquier intervención.',
+'Desarrollo, Aprendizaje y Educación; Sociedad, Familia y Educación. Desarrollo emocional y perspectiva ecológica.'
+],
+[
+'El derecho a ser diferente',
+'Temporada 1 · Episodio 3',
+'Una estudiante siente que debe ocultar parte de su identidad para encajar en el grupo. La comunidad educativa se enfrenta al reto de construir un entorno donde todas las personas puedan sentirse reconocidas.',
+'¿Es suficiente aceptar la diversidad o debemos transformar activamente la escuela?',
+'Aspiro a contribuir a una educación que no obligue a nadie a renunciar a su identidad para sentirse parte de la comunidad.',
+'Sociedad, Familia y Educación. Identidad, diversidad, igualdad y ciudadanía crítica.'
+],
+[
+'Caminos que no elegimos',
+'Temporada 1 · Episodio 4',
+'Dos estudiantes con aspiraciones similares descubren que sus circunstancias económicas y familiares condicionan de manera diferente sus oportunidades educativas.',
+'¿Hasta qué punto elegimos libremente nuestro futuro?',
+'Como orientadora, quiero reconocer las desigualdades estructurales y evitar atribuir exclusivamente al esfuerzo individual las oportunidades de cada persona.',
+'Sociedad, Familia y Educación. Desigualdad social, socialización y equidad educativa.'
+],
+[
+'Nadie orienta en soledad',
+'Temporada 1 · Episodio 5',
+'Una familia y varios docentes mantienen opiniones enfrentadas sobre las necesidades de una alumna. La orientadora intenta generar un espacio de encuentro y colaboración.',
+'¿Cómo podemos construir acuerdos desde perspectivas diferentes?',
+'No quiero entender la orientación como una tarea individual. Creo en la colaboración, la escucha y la responsabilidad compartida entre todos los agentes educativos.',
+'Procesos y Contextos Educativos. Coordinación docente, participación familiar y organización escolar.'
+],
+[
+'La orientadora que estoy construyendo',
+'Temporada 1 · Episodio 6',
+'Al finalizar su jornada, Ángela revisa las decisiones que ha tomado, los errores que ha cometido y las preguntas que todavía no sabe responder. Comprende que su identidad profesional continúa construyéndose.',
+'¿Qué profesional quiero llegar a ser y qué necesito seguir aprendiendo?',
+'No aspiro a convertirme en una orientadora perfecta, sino en una profesional reflexiva, comprometida, humana y dispuesta a seguir aprendiendo de su propia práctica.',
+'Integración de las tres asignaturas del máster. Identidad profesional, práctica reflexiva y formación permanente.'
+]
+];
 const files=[['Plan de actuación tutorial y orientación','Esquema de trabajo: objetivos, destinatarios, responsables, calendario, seguimiento y evaluación.','Pendiente de contrastar con el POAT y normativa aplicable.'],['Mapa de recursos y coordinación','Equipo directivo, tutores, departamento de orientación, familias y recursos externos. Definir mecanismos de comunicación y seguimiento.','Completar con recursos reales del contexto seleccionado.'],['Guía de entrevista','Preparar la acogida, formular preguntas abiertas, acordar objetivos, registrar lo necesario y planificar seguimiento.','Modelo provisional; adaptar según cada situación.'],['Inclusión y respuesta educativa','Identificar barreras, planificar apoyos, coordinar actuaciones y valorar participación y progreso.','Añadir referencias normativas verificadas.']];
 const refs=[['Perspectiva ecológica','Relaciones entre contextos de desarrollo, familia, escuela y sociedad.'],['Desarrollo y aprendizaje','Construcción de identidad, motivación, interacción y aprendizaje.'],['Inclusión educativa','Participación, equidad, barreras y diseño flexible de apoyos.'],['Organización escolar','Orientación, tutoría, coordinación y actuación institucional.']];
 let data={visited:[],notes:{},chat:{},agenda:{},gallery:{},episodes:{},letter:'',refs:{}};try{Object.assign(data,JSON.parse(localStorage.getItem('horizonte2032-v1')||'{}'))}catch{}
