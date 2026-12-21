@@ -188,3 +188,49 @@
 .agenda-timeline button:nth-of-type(6) {
   background: #e8e1ef;
 }
+/* INTERIOR DE LAS CITAS PROFESIONALES */
+
+.agenda-detail {
+  border-radius: 18px;
+  padding: 18px;
+  margin-bottom: 14px;
+  border: none;
+  border-left: 4px solid;
+  box-shadow: 0 3px 8px #00000005;
+}
+
+.agenda-detail h3 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.agenda-detail p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #49434f;
+}
+
+.agenda-detail-0 {
+  background: #e0ebe0;
+  border-left-color: #8eae93;
+}
+
+.agenda-detail-1 {
+  background: #f3e7d4;
+  border-left-color: #c9ab7d;
+}
+
+.agenda-detail-2 {
+  background: #e9e0f1;
+  border-left-color: #aa96c3;
+}
+
+.agenda-detail-3 {
+  background: #f1e0e5;
+  border-left-color: #c99eac;
+}
+
+.agenda-detail-4 {
+  background: #dfe9ed;
+  border-left-color: #91b0bf;
+}
