@@ -268,6 +268,52 @@ h=h.replace('<textarea',reflexion+'<textarea');
  if(current==='gallery'){
  if(sub===null)h=header(current,'Lo que me llevo','Cuatro imágenes simbólicas de una identidad en construcción.')+'<div class="gallery">'+photos.map((p,i)=>'<button class="photo" data-action="detail" data-index="'+i+'"><div class="photo-visual">'+p[1]+'</div><strong>'+p[0]+'</strong></button>').join('')+'</div><p class="muted">Símbolos propuestos, no fotografías de experiencias personales.</p>';
  else{const p=photos[sub];h=header(current,p[0],p[2])+'<div class="photo-visual" style="border-radius:18px;height:200px">'+p[1]+'</div><div class="label">¿Qué significa para mí?</div><textarea class="note-input" data-field="gallery" data-index="'+sub+'" placeholder="Tu significado personal…">'+esc(data.gallery[sub]||'')+'</textarea>'}}
+ if(current==='gallery'){
+
+const foto=(i)=>`<div class="gallery-photo gallery-photo-${i}"></div>`;
+
+if(sub===null){
+
+h=header(current,'Mi álbum de 2032','Seis imágenes que representan la orientadora que quiero llegar a ser.');
+
+h+=`<div class="gallery-grid">
+${photos.map((p,i)=>`
+<button type="button" class="gallery-item" onclick="open('gallery',${i})">
+${foto(i)}
+<div class="gallery-caption">
+<strong>${esc(p[0])}</strong>
+<small>${esc(p[2])}</small>
+</div>
+</button>
+`).join('')}
+</div>`;
+
+}else{
+
+const p=photos[sub];
+const campo=h.match(/<textarea\b[\s\S]*?<\/textarea>/);
+
+h=header(current,p[0],p[2])+`
+${foto(sub)}
+
+<div class="gallery-reflection">
+<h3>Lo que representa para mí</h3>
+<p>${esc(p[4])}</p>
+</div>
+
+<div class="gallery-reflection">
+<h3>Mi reflexión personal</h3>
+${campo?campo[0]:''}
+</div>
+
+<p class="gallery-date">21 de diciembre de 2032 · Imagen simbólica</p>
+`;
+
+}
+
+h=h.replace('<div class="app-page">','<div class="app-page gallery-page">');
+
+}
  if(current==='series'){
  if(sub===null)h=header(current,'Horizonte Films','Una colección original de relatos educativos.')+'<div class="series-hero"><small>MINISERIE · TEMPORADA 1</small><h2>La orientadora<br>que aún no soy</h2></div><div class="label">Episodios · Relatos escritos</div>'+episodes.map((e,i)=>'<button class="episode" data-action="detail" data-index="'+i+'"><strong>'+String(i+1).padStart(2,'0')+' · '+e[0]+'</strong><small>'+e[1]+' · Leer escena</small></button>').join('');
  else{const e=episodes[sub];h=header(current,e[0],e[1])+'<div class="series-hero"><small>EPISODIO '+(sub+1)+'</small><h2>'+e[0]+'</h2></div><div class="episode-text">'+e[2]+'</div><p style="font-size:14px;color:#ddd2e5">'+e[3]+'</p><textarea class="note-input" data-field="episodes" data-index="'+sub+'" placeholder="Mi interpretación…">'+esc(data.episodes[sub]||'')+'</textarea><p class="muted">Relato ficticio; vídeo pendiente de grabación.</p>'}}
