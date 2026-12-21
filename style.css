@@ -862,3 +862,239 @@
   line-height: 1.8;
   margin: 0;
 }
+/* ARCHIVOS - MALETÍN PROFESIONAL */
+
+.files-page {
+  background: #f0f3f6;
+  min-height: 100%;
+}
+
+.professional-folder {
+  background: linear-gradient(135deg,#dce8f1,#e8e0ef);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px 18px;
+  border-radius: 22px;
+  margin: 20px 0;
+  border: 1px solid #d5dce7;
+}
+
+.folder-symbol {
+  font-size: 45px;
+}
+
+.professional-folder h2 {
+  color: #4a5870;
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.professional-folder p {
+  color: #788398;
+  font-size: 13px;
+  margin: 0;
+}
+
+.files-section {
+  font-size: 18px;
+  color: #526178;
+  margin: 25px 0 15px;
+}
+
+.professional-file {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+  gap: 12px;
+  padding: 13px;
+  background: #ffffff;
+  border: 1px solid #dbe1e9;
+  border-radius: 17px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.file-symbol {
+  width: 52px;
+  height: 65px;
+  flex-shrink: 0;
+  border-radius: 10px 14px 10px 10px;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+}
+
+.file-color-0 {
+  background: #dce8f3;
+}
+
+.file-color-1 {
+  background: #e7dff0;
+}
+
+.file-color-2 {
+  background: #f0e0e6;
+}
+
+.file-color-3 {
+  background: #dfebdc;
+}
+
+.file-color-4 {
+  background: #e3e5f1;
+}
+
+.file-color-5 {
+  background: #f2e7d4;
+}
+
+.file-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.file-info strong {
+  display: block;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #394459;
+  margin-bottom: 5px;
+}
+
+.file-info span {
+  display: block;
+  color: #818b9b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.file-info small {
+  display: block;
+  color: #9786a7;
+  font-size: 10px;
+  margin-top: 6px;
+}
+
+.file-arrow {
+  color: #8695a8;
+  font-size: 25px;
+}
+
+.file-preview {
+  background: #e0eaf3;
+  text-align: center;
+  padding: 25px 18px;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+
+.file-large-icon {
+  font-size: 55px;
+}
+
+.file-preview h2 {
+  font-size: 22px;
+  color: #43536b;
+  margin: 15px 0;
+}
+
+.file-preview small {
+  color: #72849b;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.file-card {
+  background: #ffffff;
+  border: 1px solid #dfe4ec;
+  border-radius: 17px;
+  padding: 18px;
+  margin-top: 15px;
+}
+
+.file-card h3 {
+  color: #60738b;
+  font-size: 17px;
+  margin: 0 0 12px;
+}
+
+.file-card p,
+.file-card li {
+  color: #566273;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.file-card ol {
+  padding-left: 20px;
+}
+
+.file-card li {
+  padding-bottom: 10px;
+}
+
+.file-reflection {
+  background: #e9e1f1;
+  border-left: 4px solid #ae99c3;
+  padding: 18px;
+  border-radius: 14px;
+  margin-top: 15px;
+}
+
+.file-reflection h3 {
+  color: #79648f;
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+.file-reflection p {
+  color: #62526e;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.professional-template {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 300px;
+  padding: 14px;
+  border: 1px solid #d7dce5;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #435069;
+  font-size: 13px;
+  line-height: 1.8;
+  resize: vertical;
+}
+
+.file-download {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 14px;
+  background: #7189a8;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.file-card small {
+  display: block;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #818b9b;
+  margin-top: 10px;
+}
+
+.file-disclaimer {
+  color: #8d97a6;
+  font-size: 11px;
+  text-align: center;
+  margin: 20px 0;
+}
