@@ -83,3 +83,108 @@
 .app-page:has(.bubble) .app-header {
   border-radius: 12px 12px 0 0;
 }
+/* DISEÑO DE LA AGENDA PROFESIONAL */
+
+.agenda-calendar {
+  background: #ffffff;
+  border: 1px solid #e4dce9;
+  border-radius: 22px;
+  padding: 18px 12px;
+  margin: 18px 0;
+  box-shadow: 0 5px 15px #8c79a510;
+}
+
+.agenda-month {
+  font-size: 19px;
+  font-weight: 700;
+  color: #51445f;
+  margin-bottom: 20px;
+}
+
+.agenda-week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+  text-align: center;
+}
+
+.agenda-day {
+  padding: 10px 0;
+  border-radius: 16px;
+  color: #51445f;
+}
+
+.agenda-day small {
+  display: block;
+  font-size: 9px;
+  margin-bottom: 8px;
+  color: #81728e;
+}
+
+.agenda-day strong {
+  font-size: 18px;
+}
+
+.agenda-today {
+  background: #8874a3;
+  color: white;
+  box-shadow: 0 4px 10px #8874a340;
+}
+
+.agenda-today small {
+  color: white;
+}
+
+.agenda-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eee8f2;
+  margin-top: 18px;
+  padding-top: 16px;
+  font-size: 12px;
+}
+
+.agenda-summary strong {
+  background: #dce9df;
+  color: #42634d;
+  border-radius: 20px;
+  padding: 6px 12px;
+}
+
+/* COLORES DE LAS CITAS */
+
+.agenda-timeline button {
+  border-radius: 16px;
+  margin-bottom: 10px;
+  border: 1px solid #0000000d;
+  transition: transform 0.2s ease;
+}
+
+.agenda-timeline button:active {
+  transform: scale(0.98);
+}
+
+.agenda-timeline button:nth-of-type(1) {
+  background: #e0ebe0;
+}
+
+.agenda-timeline button:nth-of-type(2) {
+  background: #e9e0f1;
+}
+
+.agenda-timeline button:nth-of-type(3) {
+  background: #f3e7d4;
+}
+
+.agenda-timeline button:nth-of-type(4) {
+  background: #f1e0e5;
+}
+
+.agenda-timeline button:nth-of-type(5) {
+  background: #dfe9ed;
+}
+
+.agenda-timeline button:nth-of-type(6) {
+  background: #e8e1ef;
+}
