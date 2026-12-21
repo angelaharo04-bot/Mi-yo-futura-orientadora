@@ -618,6 +618,96 @@ h=h.replace('<div class="app-page">','<div class="app-page podcast-page">');
  if(current==='files'){
  if(sub===null)h=header(current,'Mis archivos','Materiales de trabajo y herramientas profesionales provisionales.')+files.map((f,i)=>row(f[0],'Documento de trabajo · Abrir','detail',i,'files')).join('');
  else{const f=files[sub];h=header(current,f[0],'Documento de trabajo · Provisional')+'<div class="card"><p>'+f[1]+'</p><div class="label">Pendiente de revisión</div><p>'+f[2]+'</p></div><button class="primary" data-action="download" data-index="'+sub+'">Descargar esquema (.txt)</button>'}}
+ if(current==='files'){
+
+if(sub===null){
+
+h=header(current,'Mis archivos','Mi maletín de herramientas profesionales.');
+
+h+=`
+<div class="professional-folder">
+<div class="folder-symbol">📂</div>
+<div>
+<h2>Orientación educativa</h2>
+<p>6 documentos de trabajo</p>
+</div>
+</div>
+
+<h3 class="files-section">Documentos profesionales</h3>
+
+${files.map((f,i)=>`
+<button type="button" class="professional-file" onclick="open('files',${i})">
+<div class="file-symbol file-color-${i}">
+${f[2]}
+</div>
+<div class="file-info">
+<strong>${esc(f[0])}</strong>
+<span>${esc(f[1])}</span>
+<small>Plantilla editable · TXT</small>
+</div>
+<div class="file-arrow">›</div>
+</button>
+`).join('')}
+`;
+
+}else{
+
+const f=files[sub];
+
+const plantilla=
+f[0].toUpperCase()+
+'\nOrientación educativa · Mi horizonte'+
+'\nDocumento de trabajo provisional\n\n'+
+'Fecha: __________________________\n\n'+
+f[4].map((x,i)=>
+(i+1)+'. '+x+'\n\n________________________________\n________________________________\n'
+).join('\n');
+
+h=header(current,f[0],'Documento profesional · Plantilla de trabajo')+`
+
+<div class="file-preview">
+<div class="file-large-icon">${f[2]}</div>
+<h2>${esc(f[0])}</h2>
+<small>PLANTILLA EDITABLE</small>
+</div>
+
+<div class="file-card">
+<h3>🎯 Finalidad</h3>
+<p>${esc(f[3])}</p>
+</div>
+
+<div class="file-card">
+<h3>📋 Estructura del documento</h3>
+<ol>
+${f[4].map(x=>`<li>${esc(x)}</li>`).join('')}
+</ol>
+</div>
+
+<div class="file-reflection">
+<h3>💭 Mi mirada profesional</h3>
+<p>${esc(f[5])}</p>
+</div>
+
+<div class="file-card">
+<h3>Mi plantilla de trabajo</h3>
+<p>Puedes editar el contenido antes de descargarlo. Utiliza únicamente datos ficticios.</p>
+<textarea id="professional-template" class="professional-template">${esc(plantilla)}</textarea>
+
+<button type="button" class="file-download" onclick="download('Plantilla-orientacion-'+sub+'.txt',document.getElementById('professional-template').value)">
+↓ Descargar documento
+</button>
+
+<small>Descarga tus cambios antes de salir de esta pantalla.</small>
+</div>
+
+<p class="file-disclaimer">Material académico · Modelo no oficial</p>
+`;
+
+}
+
+h=h.replace('<div class="app-page">','<div class="app-page files-page">');
+
+}
  if(current==='mail'){h=header(current,'Bandeja de entrada','Correspondencia imaginaria entre presente y futuro.')+'<div class="card"><div class="label">De: Mi yo de 2032</div><small>Para: Mi yo de 2026 · Carta ficticia</small><h3 style="margin-top:13px">El futuro aún no está escrito</h3><p>No puedo contarte cómo será nuestra vida, porque todavía no existe. Pero sí podemos preguntarnos qué clase de profesional queremos ser, cómo queremos escuchar a las personas y qué compromisos estamos dispuestas a asumir. El horizonte comienza hoy.</p></div><div class="label">Mi respuesta al futuro</div><textarea class="note-input" data-field="letter" placeholder="Escribe tu carta, tus compromisos y tus dudas…">'+esc(data.letter)+'</textarea><p class="muted">Tu respuesta es privada y se guarda en este navegador.</p><button class="primary" data-action="export">Exportar mis reflexiones</button>'}
  if(current==='library'){
  if(sub===null)h=header(current,'Mis referentes','Conceptos para conectar las tres asignaturas. Referencias exactas pendientes de verificar.')+'<input class="field search" id="searchRefs" placeholder="Buscar concepto…" aria-label="Buscar concepto"><div id="libraryRows">'+refs.map((r,i)=>row(r[0],r[1],'detail',i,'library')).join('')+'</div>';
