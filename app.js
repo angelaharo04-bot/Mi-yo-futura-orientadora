@@ -264,7 +264,56 @@ const files=[
 'Aspiro a contribuir a una escuela donde todas las personas puedan sentirse seguras, escuchadas y reconocidas.'
 ]
 ];
-const refs=[['Perspectiva ecológica','Relaciones entre contextos de desarrollo, familia, escuela y sociedad.'],['Desarrollo y aprendizaje','Construcción de identidad, motivación, interacción y aprendizaje.'],['Inclusión educativa','Participación, equidad, barreras y diseño flexible de apoyos.'],['Organización escolar','Orientación, tutoría, coordinación y actuación institucional.']];
+const refs=[
+[
+'Perspectiva ecológica',
+'Comprender a la persona desde sus contextos.',
+'Urie Bronfenbrenner · 1979',
+'Bronfenbrenner, U. (1979). The ecology of human development: Experiments by nature and design. Harvard University Press.',
+'Como futura orientadora, quiero comprender al alumnado teniendo en cuenta sus relaciones familiares, escolares, sociales y culturales. No puedo interpretar sus dificultades de manera aislada, sin conocer el contexto en el que se producen.',
+'https://doi.org/10.2307/j.ctv26071r6'
+],
+[
+'Desarrollo y aprendizaje',
+'Aprender a través de la interacción social.',
+'Lev Vygotsky · 1978',
+'Vygotsky, L. S. (1978). Mind in society: The development of higher psychological processes. Harvard University Press.',
+'Quiero contribuir a que cada estudiante pueda avanzar mediante apoyos ajustados a sus necesidades, reconociendo el papel de la interacción social y de la mediación educativa en su desarrollo.',
+'https://doi.org/10.2307/j.ctvjf9vz4'
+],
+[
+'Educación inclusiva',
+'Eliminar barreras y favorecer la participación.',
+'Tony Booth y Mel Ainscow · 2015',
+'Booth, T., y Ainscow, M. (2015). Guía para la educación inclusiva: Desarrollando el aprendizaje y la participación en los centros escolares. FUHEM y OEI.',
+'La inclusión no debería depender de la capacidad del alumnado para adaptarse a la escuela, sino de la capacidad de la escuela para responder a su diversidad. Quiero contribuir a identificar y eliminar las barreras existentes.',
+'https://www.fuhem.es/'
+],
+[
+'Diseño Universal para el Aprendizaje',
+'Diferentes caminos para aprender.',
+'CAST · 2024',
+'CAST. (2024). Universal Design for Learning Guidelines version 3.0.',
+'Mi compromiso será promover propuestas educativas flexibles que reconozcan las diferencias individuales y ofrezcan múltiples formas de implicación, representación, acción y expresión.',
+'https://udlguidelines.cast.org/'
+],
+[
+'Familia, escuela y comunidad',
+'Construir una responsabilidad educativa compartida.',
+'Joyce L. Epstein y colaboradores · 2018',
+'Epstein et al. (2018). School, family, and community partnerships: Your handbook for action (4.ª ed.). Corwin.',
+'Quiero establecer relaciones de confianza con las familias, evitando prejuicios y reconociendo que la educación es una responsabilidad compartida entre diferentes agentes y contextos.',
+'https://www.corwin.com/books/school-family-and-community-pa-242535'
+],
+[
+'La profesional reflexiva',
+'Aprender de mi propia práctica.',
+'Donald A. Schön · 1983',
+'Schön, D. A. (1983). The reflective practitioner: How professionals think in action. Temple Smith.',
+'No quiero convertirme en una profesional que actúe de forma automática. Aspiro a revisar mis decisiones, cuestionar mis propias creencias, reconocer mis errores y continuar aprendiendo durante toda mi trayectoria.',
+'https://books.google.com/books?id=eptgQgAACAAJ'
+]
+];
 let data={visited:[],notes:{},chat:{},agenda:{},gallery:{},episodes:{},letter:'',refs:{}};try{Object.assign(data,JSON.parse(localStorage.getItem('horizonte2032-v1')||'{}'))}catch{}
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function save(){try{localStorage.setItem('horizonte2032-v1',JSON.stringify(data))}catch{} updateProgress()}
