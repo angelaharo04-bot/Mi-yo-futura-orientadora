@@ -437,7 +437,93 @@ ${campo?campo[0]:''}
 h=h.replace('<div class="app-page">','<div class="app-page films-page">');
 
 }
- if(current==='podcast'){h=header(current,'Voces del horizonte','Un espacio para incorporar una reflexión con tu voz.')+'<div class="pod-art"><span>◉</span><strong>Voces del horizonte</strong><small>Orientación educativa</small></div><div class="card"><h3>La orientadora que quiero ser</h3><p>Guion sugerido: qué me trae a la orientación, qué principios quiero defender y qué necesito seguir aprendiendo.</p><small>Grabación no incorporada</small><label class="secondary" for="audioFile" style="cursor:pointer;text-align:center">Seleccionar mi audio</label><input id="audioFile" type="file" accept="audio/*" aria-label="Seleccionar mi audio" style="width:100%;font-size:12px"><div id="audioSlot">'+(audioUrl?'<audio class="audio" controls src="'+audioUrl+'"></audio>':'')+'</div><p class="muted">El archivo se reproduce localmente, no se sube ni se conserva al cerrar la página.</p></div>'}
+ if(current==='podcast'){
+
+const podcasts=[
+{
+titulo:'Aprender a mirar',
+asignatura:'Sociedad, Familia y Educación',
+audio:'podcast1.m4a',
+guion:'Uno de los aprendizajes que me llevo del máster es la necesidad de comprender al alumnado más allá de lo que sucede dentro del aula. Cada estudiante forma parte de una familia, una sociedad y una realidad cultural que influyen en su desarrollo y en sus oportunidades educativas. Como futura orientadora, quiero evitar las interpretaciones simplistas y los juicios precipitados. Quiero aprender a reconocer las desigualdades, cuestionar mis propios prejuicios y comprender la diversidad desde una perspectiva inclusiva. Orientar también significa aprender a mirar aquello que muchas veces permanece invisible.',
+reflexion:'Antes de intervenir sobre una persona, necesito comprender el contexto en el que vive.'
+},
+{
+titulo:'Comprender antes de intervenir',
+asignatura:'Desarrollo, Aprendizaje y Educación',
+audio:'podcast2.m4a',
+guion:'El aprendizaje no puede entenderse únicamente a través de las calificaciones o del rendimiento académico. Detrás de cada estudiante existen emociones, experiencias, motivaciones, necesidades y diferentes formas de aprender. Como futura orientadora, quiero desarrollar una mirada sensible hacia estas diferencias. Me preocupa reducir a una persona a una etiqueta o interpretar sus dificultades sin haberla escuchado previamente. Aspiro a acompañar los procesos de desarrollo respetando los ritmos individuales y promoviendo una educación que permita a cada estudiante participar y avanzar desde sus propias posibilidades.',
+reflexion:'No quiero buscar respuestas rápidas. Quiero aprender a formular mejores preguntas.'
+},
+{
+titulo:'La escuela que quiero construir',
+asignatura:'Procesos y Contextos Educativos',
+audio:'podcast3.m4a',
+guion:'Imagino mi futuro profesional dentro de una escuela que no se limite a transmitir conocimientos, sino que también acompañe, cuide y transforme. Entiendo la orientación educativa como una responsabilidad compartida entre el profesorado, las familias, el alumnado y el resto de profesionales. Quiero contribuir a construir una cultura de colaboración, prevención y participación. Sé que encontraré dificultades y que no siempre tendré todas las respuestas. Por eso, considero fundamental mantener una actitud reflexiva y continuar formándome. Mi objetivo no es convertirme en una orientadora perfecta, sino en una profesional comprometida con una educación más humana, democrática e inclusiva.',
+reflexion:'Mi identidad profesional no termina con el máster. Se construirá durante toda mi trayectoria.'
+}
+];
+
+if(sub===null){
+
+h=header(current,'Voces del horizonte','Mi voz, mis aprendizajes y mi identidad profesional.');
+
+h+=`
+<div class="podcast-cover">
+<div class="podcast-mic">🎙️</div>
+<small>UN PÓDCAST DE ÁNGELA</small>
+<h2>Voces del horizonte</h2>
+<p>Reflexiones desde mi futuro profesional.</p>
+<span>Temporada 1 · 3 episodios</span>
+</div>
+
+<h3 class="podcast-section">Episodios</h3>
+
+${podcasts.map((p,i)=>`
+<button type="button" class="podcast-row" onclick="open('podcast',${i})">
+<div class="podcast-icon podcast-color-${i}">🎙️</div>
+<div class="podcast-info">
+<small>EPISODIO ${i+1}</small>
+<strong>${esc(p.titulo)}</strong>
+<span>${esc(p.asignatura)}</span>
+</div>
+<div class="podcast-arrow">›</div>
+</button>
+`).join('')}
+`;
+
+}else{
+
+const p=podcasts[sub];
+
+h=header(current,p.titulo,p.asignatura)+`
+<div class="podcast-episode podcast-color-${sub}">
+<div class="podcast-mic">🎙️</div>
+<small>VOCES DEL HORIZONTE</small>
+<h2>${esc(p.titulo)}</h2>
+<p>Ángela · Episodio ${Number(sub)+1}</p>
+</div>
+
+<div class="podcast-player">
+<audio controls preload="none" src="${p.audio}"></audio>
+<small>Si la grabación aún no está disponible, puedes leer el guion.</small>
+</div>
+
+<div class="podcast-transcript">
+<h3>📝 Guion del episodio</h3>
+<p>${esc(p.guion)}</p>
+</div>
+
+<div class="podcast-reflection">
+<h3>💭 La idea que me llevo</h3>
+<p>${esc(p.reflexion)}</p>
+</div>
+`;
+
+}
+
+h=h.replace('<div class="app-page">','<div class="app-page podcast-page">');
+
+}
  if(current==='files'){
  if(sub===null)h=header(current,'Mis archivos','Materiales de trabajo y herramientas profesionales provisionales.')+files.map((f,i)=>row(f[0],'Documento de trabajo · Abrir','detail',i,'files')).join('');
  else{const f=files[sub];h=header(current,f[0],'Documento de trabajo · Provisional')+'<div class="card"><p>'+f[1]+'</p><div class="label">Pendiente de revisión</div><p>'+f[2]+'</p></div><button class="primary" data-action="download" data-index="'+sub+'">Descargar esquema (.txt)</button>'}}
