@@ -60,6 +60,68 @@ else{const c=chats[sub],state=data.chat[sub]||{step:1,choice:null};const tm=n=>{
  if(current==='agenda'){
  if(sub===null)h=header(current,'Martes 21','Agenda imaginaria · Una jornada profesional por descubrir.')+agenda.map((a,i)=>'<button class="list-row time-row" data-action="detail" data-index="'+i+'"><time>'+a[0]+'</time><div><strong>'+a[1]+'</strong><small>'+a[3]+'</small></div><span class="chev">'+(data.agenda[i]?'✓':'›')+'</span></button>').join('');
  else{const a=agenda[sub];h=header(current,a[1],a[0]+' · '+a[3])+'<div class="card"><h3>Actuación posible</h3><p>'+a[2]+'</p></div><div class="label">Mi propuesta de actuación</div><textarea class="note-input" data-field="agenda" data-index="'+sub+'" placeholder="¿Cómo la llevarías a cabo?">'+esc(data.agenda[sub]||'')+'</textarea><p class="muted">Se guarda en este navegador.</p>'}}
+ if(current==='agenda' && sub!==null){
+
+const detallesAgenda=[
+[
+'Crear un vínculo de confianza que favorezca el bienestar emocional del alumnado.',
+'Realizar una entrevista individual, escuchar sin juzgar, identificar necesidades y acordar un seguimiento respetando la confidencialidad y sus límites.',
+'Desarrollo emocional, escucha activa, construcción de la identidad y perspectiva ecológica de la educación.',
+'No quiero ser una profesional que busque respuestas rápidas ante problemas complejos. Antes de intervenir, quiero aprender a comprender.',
+'Desarrollar mis habilidades de comunicación, empatía y escucha.'
+],
+[
+'Promover una toma de decisiones académicas y profesionales autónoma e informada.',
+'Explorar intereses, analizar expectativas familiares, presentar diferentes itinerarios formativos y elaborar un plan de orientación individualizado.',
+'Construcción de la identidad, socialización, expectativas familiares y desigualdades educativas.',
+'Orientar no significa decidir por otra persona. También implica cuestionar mis propios prejuicios sobre lo que considero éxito académico.',
+'Mantener actualizados mis conocimientos sobre los diferentes itinerarios formativos.'
+],
+[
+'Eliminar barreras que dificulten el aprendizaje y la participación.',
+'Observar las dinámicas del aula, escuchar al alumnado, coordinarme con el profesorado y proponer distintas formas de enseñar, participar y expresar lo aprendido.',
+'Atención a la diversidad, Diseño Universal para el Aprendizaje, aprendizaje significativo y expectativas docentes.',
+'Antes de preguntarme qué le ocurre a un estudiante, quiero preguntarme qué puede cambiar la escuela para responder mejor a sus necesidades.',
+'Formarme continuamente en metodologías inclusivas y evaluación de las barreras educativas.'
+],
+[
+'Fortalecer la colaboración entre familia, escuela y alumnado.',
+'Escuchar las preocupaciones familiares, incorporar la perspectiva del estudiante, identificar necesidades compartidas y establecer acuerdos de seguimiento.',
+'Perspectiva ecológica, diversidad familiar, socialización y corresponsabilidad educativa.',
+'No todas las familias disponen de los mismos recursos ni oportunidades. Quiero evitar interpretar sus dificultades como falta de interés.',
+'Construir relaciones profesionales basadas en el respeto, la confianza y la colaboración.'
+],
+[
+'Favorecer una convivencia escolar segura, democrática e inclusiva.',
+'Analizar el clima escolar, detectar situaciones de exclusión, impulsar actividades preventivas y coordinar la respuesta educativa con los profesionales responsables.',
+'Ciudadanía crítica, igualdad, educación emocional, influencia del grupo de iguales y convivencia escolar.',
+'No quiero limitar mi trabajo a intervenir cuando aparece un conflicto. Aspiro a contribuir a una cultura escolar que prevenga la exclusión.',
+'Impulsar actuaciones preventivas y espacios reales de participación del alumnado.'
+],
+[
+'Evaluar críticamente mi intervención y favorecer mi desarrollo profesional.',
+'Revisar las decisiones de la jornada, valorar sus resultados, reconocer dificultades, solicitar asesoramiento cuando sea necesario y registrar propuestas de mejora.',
+'Práctica reflexiva, identidad profesional, autorregulación y aprendizaje permanente.',
+'Ser orientadora no significa tener todas las respuestas. Reconocer mis límites también forma parte de mi responsabilidad profesional.',
+'Conservar una actitud crítica, humilde y abierta al aprendizaje durante toda mi trayectoria.'
+]
+];
+
+const d=detallesAgenda[sub];
+
+const apartados=[
+['🎯 Objetivo profesional',d[0]],
+['📋 Actuaciones profesionales',d[1]],
+['🧠 Conexión con el máster',d[2]],
+['💭 Mi reflexión crítica',d[3]],
+['🌱 Mi compromiso de mejora',d[4]]
+];
+
+const tarjetas=apartados.map(x=>'<div class="card"><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>').join('');
+
+h=h.replace('<div class="card">',tarjetas+'<div class="card">');
+
+}
  if(current==='notes'){
  if(sub===null)h=header(current,'Mis notas','Un espacio para conectar los aprendizajes con mi propia identidad.')+prompts.map((p,i)=>row(p[0],data.notes[i]?'Reflexión guardada':p[1],'detail',i,'notes')).join('')+'<p class="muted">Las reflexiones están vacías a propósito: deben recoger tu propia voz.</p>';
  else{const p=prompts[sub];h=header(current,p[0],p[1])+'<textarea class="note-input" data-field="notes" data-index="'+sub+'" placeholder="Escribe aquí tu reflexión personal…">'+esc(data.notes[sub]||'')+'</textarea><p class="muted">Guardado automático en este navegador.</p>'}}
