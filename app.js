@@ -708,7 +708,115 @@ ${f[4].map(x=>`<li>${esc(x)}</li>`).join('')}
 h=h.replace('<div class="app-page">','<div class="app-page files-page">');
 
 }
- if(current==='mail'){h=header(current,'Bandeja de entrada','Correspondencia imaginaria entre presente y futuro.')+'<div class="card"><div class="label">De: Mi yo de 2032</div><small>Para: Mi yo de 2026 · Carta ficticia</small><h3 style="margin-top:13px">El futuro aún no está escrito</h3><p>No puedo contarte cómo será nuestra vida, porque todavía no existe. Pero sí podemos preguntarnos qué clase de profesional queremos ser, cómo queremos escuchar a las personas y qué compromisos estamos dispuestas a asumir. El horizonte comienza hoy.</p></div><div class="label">Mi respuesta al futuro</div><textarea class="note-input" data-field="letter" placeholder="Escribe tu carta, tus compromisos y tus dudas…">'+esc(data.letter)+'</textarea><p class="muted">Tu respuesta es privada y se guarda en este navegador.</p><button class="primary" data-action="export">Exportar mis reflexiones</button>'}
+ if(current==='mail'){
+
+if(sub===null){
+
+h=header(current,'Bandeja de entrada','Correspondencia entre mi presente y mi futuro.');
+
+h+=`
+<div class="mail-inbox">
+<button type="button" class="mail-message" onclick="open('mail',0)">
+<div class="mail-avatar">A</div>
+<div class="mail-info">
+<small>21 DIC 2032 · 08:00</small>
+<strong>Ángela · Mi yo futuro</strong>
+<h3>Ojalá no olvides quién querías ser</h3>
+<p>Querida Ángela de 2026, quizás todavía no tengas todas las respuestas...</p>
+</div>
+</button>
+
+<button type="button" class="mail-message" onclick="open('mail',1)">
+<div class="mail-avatar mail-avatar-present">A</div>
+<div class="mail-info">
+<small>BORRADOR · 2026</small>
+<strong>Ángela · Mi yo presente</strong>
+<h3>Una promesa para mi futuro</h3>
+<p>Una carta para la profesional que estoy construyendo.</p>
+</div>
+</button>
+</div>
+`;
+
+}else if(Number(sub)===0){
+
+h=header(current,'Ojalá no olvides quién querías ser','Carta recibida desde 2032')+`
+
+<div class="mail-sender">
+<div class="mail-avatar">A</div>
+<div>
+<strong>Ángela · Mi yo futuro</strong>
+<p>Para: Ángela de 2026</p>
+<small>21 de diciembre de 2032 · Ficción</small>
+</div>
+</div>
+
+<div class="mail-letter">
+
+<h3>Querida Ángela de 2026:</h3>
+
+<p>Quizás todavía no tengas todas las respuestas. Quizás te preguntes si estarás preparada para afrontar la responsabilidad de acompañar a otras personas en momentos importantes de sus vidas.</p>
+
+<p>No quiero que confundas tus inseguridades con una falta de capacidad. Tener dudas también significa reconocer que todavía queda mucho por aprender.</p>
+
+<p>Espero que nunca olvides por qué elegiste la orientación educativa. Que detrás de cada expediente, cada informe y cada entrevista recuerdes que existe una persona con una historia, unas circunstancias y unos sueños propios.</p>
+
+<p>Ojalá no permitas que la rutina te haga perder la sensibilidad. Que sigas cuestionando las desigualdades, defendiendo la inclusión y escuchando incluso cuando resulte más fácil juzgar.</p>
+
+<p>Habrá días difíciles. No podrás resolverlo todo ni cambiar todas las realidades. Pero recuerda que acompañar, reconocer y ofrecer oportunidades también puede marcar una diferencia.</p>
+
+<p>No necesitas convertirte en una orientadora perfecta. Necesitas seguir siendo humana, reflexiva, responsable y consciente de todo aquello que aún puedes aprender.</p>
+
+<p>Cuando tengas dudas, vuelve a estas páginas. Recuerda a la estudiante que imaginaba su futuro y que deseaba contribuir a una educación más justa.</p>
+
+<p>Espero que sigas construyendo ese horizonte.</p>
+
+<div class="mail-signature">
+Con cariño,<br>
+Ángela de 2032.
+</div>
+
+</div>
+
+<button type="button" class="mail-reply" onclick="open('mail',1)">
+Responder a mi yo futuro
+</button>
+`;
+
+}else{
+
+h=header(current,'Una promesa para mi futuro','Carta de Ángela de 2026')+`
+
+<div class="mail-compose">
+<p><strong>De:</strong> Ángela · 2026</p>
+<p><strong>Para:</strong> Mi yo futuro · 2032</p>
+<p><strong>Asunto:</strong> Una promesa para mi futuro</p>
+</div>
+
+<div class="mail-letter">
+<h3>Querida Ángela de 2032:</h3>
+
+<p>Hoy comienzo a construir la profesional que algún día espero llegar a ser.</p>
+
+<p>Este espacio recoge mis deseos, mis compromisos, mis dudas y todo aquello que no quiero olvidar durante mi trayectoria.</p>
+
+<textarea class="mail-writing" placeholder="Escribe aquí tu carta..." oninput="data.letter=this.value;save()">${esc(data.letter)}</textarea>
+
+<p>Con cariño,<br>Ángela de 2026.</p>
+</div>
+
+<button type="button" class="mail-reply" onclick="download('Mi-carta-a-2032.txt',data.letter||'')">
+↓ Descargar mi carta
+</button>
+
+<p class="mail-notice">Tu borrador se guarda en este navegador. Esta correspondencia es simbólica y no se envía por correo real.</p>
+`;
+
+}
+
+h=h.replace('<div class="app-page">','<div class="app-page mail-page">');
+
+}
  if(current==='library'){
  if(sub===null)h=header(current,'Mis referentes','Conceptos para conectar las tres asignaturas. Referencias exactas pendientes de verificar.')+'<input class="field search" id="searchRefs" placeholder="Buscar concepto…" aria-label="Buscar concepto"><div id="libraryRows">'+refs.map((r,i)=>row(r[0],r[1],'detail',i,'library')).join('')+'</div>';
  else{const r=refs[sub];h=header(current,r[0],r[1])+'<div class="card"><h3>Fundamentación pendiente</h3><p>Incorpora aquí un autor o documento que hayas trabajado y una referencia bibliográfica comprobada. No se han inventado citas.</p></div><textarea class="note-input" data-field="refs" data-index="'+sub+'" placeholder="Autor, año, referencia y relación con mi práctica…">'+esc(data.refs[sub]||'')+'</textarea>'}}
