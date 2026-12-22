@@ -301,7 +301,7 @@ const refs=[
 'Familia, escuela y comunidad',
 'Construir una responsabilidad educativa compartida.',
 'Joyce L. Epstein y colaboradores · 2018',
-'Epstein et al. (2018). School, family, and community partnerships: Your handbook for action (4.ª ed.). Corwin.',
+'Epstein, J. L., Sanders, M. G., Sheldon, S. B., Simon, B. S., Salinas, K. C., Jansorn, N. R., Van Voorhis, F. L., Martin, C. S., Thomas, B. G., Greenfeld, M. D., Hutchins, D. J., y Williams, K. J. (2018). School, family, and community partnerships: Your handbook for action (4.ª ed.). Corwin.',
 'Quiero establecer relaciones de confianza con las familias, evitando prejuicios y reconociendo que la educación es una responsabilidad compartida entre diferentes agentes y contextos.',
 'https://www.corwin.com/books/school-family-and-community-pa-242535'
 ],
