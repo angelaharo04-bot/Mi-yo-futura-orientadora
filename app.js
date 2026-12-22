@@ -277,7 +277,7 @@ const refs=[
 'Desarrollo y aprendizaje',
 'Aprender a través de la interacción social.',
 'Lev Vygotsky · 1978',
-'Vygotsky, L. S. (1978). Mind in society: The development of higher psychological processes. Harvard University Press.',
+'Vygotsky, L. S. (1978). Mind in society: The development of higher psychological processes (M. Cole, V. John-Steiner, S. Scribner y E. Souberman, Eds.). Harvard University Press.',
 'Quiero contribuir a que cada estudiante pueda avanzar mediante apoyos ajustados a sus necesidades, reconociendo el papel de la interacción social y de la mediación educativa en su desarrollo.',
 'https://doi.org/10.2307/j.ctvjf9vz4'
 ],
