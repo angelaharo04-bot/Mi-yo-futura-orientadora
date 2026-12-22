@@ -84,7 +84,7 @@ card.innerHTML = `
 <p>Seis historias. Seis aprendizajes. Un horizonte.</p>
 
 <video controls playsinline preload="metadata">
-<source src="Horizonte_Films_Trailer.mp4" type="video/mp4">
+<source src="Horizonte_Films_Trailer.MP4" type="video/mp4">
 </video>
 
 <p>Temporada 1 · 39 segundos</p>
