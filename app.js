@@ -978,4 +978,39 @@ view.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
 view.addEventListener('input',e=>{let el=e.target;if(el.dataset.field){const f=el.dataset.field;if(f==='letter')data.letter=el.value;else data[f][el.dataset.index]=el.value;save()}if(el.id==='searchRefs'){const s=el.value.toLowerCase();$('#libraryRows').innerHTML=refs.map((r,i)=>({r,i})).filter(x=>x.r.join(' ').toLowerCase().includes(s)).map(x=>row(x.r[0],x.r[1],'detail',x.i,'library')).join('')||'<p class="muted">No hay conceptos que coincidan.</p>'}});
 view.addEventListener('change',e=>{if(e.target.id==='audioFile'&&e.target.files[0]){if(audioUrl)URL.revokeObjectURL(audioUrl);audioUrl=URL.createObjectURL(e.target.files[0]);$('#audioSlot').innerHTML='<audio class="audio" controls src="'+audioUrl+'"></audio>'}});
 $('#homeButton').addEventListener('click',()=>current==='lock'?home():home());$('#lockButton').addEventListener('click',lock);document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(current==='lock')home();else if(current==='home')lock();else if(sub!==null)open(current);else home()}});
+if (!data.letter) {
+data.letter = `No sé dónde estarás cuando leas estas palabras. No sé en qué centro trabajarás, qué personas habrás conocido ni cuántas veces habrás dudado de ti misma. Pero espero que, estés donde estés, recuerdes a la persona que hoy sueña con convertirse en orientadora educativa.
+
+Te escribo desde 2026. Acabo de terminar Pedagogía y estoy cursando el Máster de Profesorado, en la especialidad de Orientación Educativa. Tengo ilusión, muchas preguntas y también miedo a no estar suficientemente preparada.
+
+Durante estos meses he comenzado a comprender que educar y orientar significa mucho más que transmitir conocimientos o resolver problemas.
+
+Sociedad, Familia y Educación me ha enseñado a mirar más allá de lo evidente y a comprender que cada persona está atravesada por su historia y sus circunstancias.
+
+Desarrollo, Aprendizaje y Educación me ha recordado que cada estudiante tiene su propio ritmo, sus emociones, sus necesidades y una manera particular de relacionarse con el mundo.
+
+Procesos y Contextos Educativos me ha permitido comprender que transformar la educación requiere colaboración, compromiso y una mirada compartida.
+
+Espero que nunca olvides estos aprendizajes.
+
+Deseo que tu despacho sea un lugar seguro. Que nadie tenga miedo de llamar a tu puerta. Que seas capaz de escuchar antes de juzgar, comprender antes de intervenir y acompañar sin imponer.
+
+Ojalá nunca reduzcas a una persona a una calificación, un diagnóstico, una etiqueta o una dificultad.
+
+Quiero que defiendas una educación inclusiva, que cuestiones las injusticias y que no permitas que la rutina te haga perder la sensibilidad.
+
+Sé que habrá días difíciles. Habrá situaciones en las que no encuentres respuestas y momentos en los que cuestiones tus propias capacidades. Cuando eso ocurra, recuerda que no tienes que solucionarlo todo sola y que pedir ayuda también forma parte de ser una buena profesional.
+
+No te exijo que seas perfecta. Solo te pido que seas humana.
+
+Que sigas aprendiendo, que reconozcas tus errores y que conserves la ilusión con la que hoy estoy construyendo este futuro.
+
+Y si alguna vez olvidas por qué elegiste este camino, vuelve a estas palabras.
+
+Espero que estés orgullosa de todo lo que has conseguido, pero también de todo lo que has sido capaz de superar.
+
+En 2026 todavía estoy aprendiendo a ser tú.
+
+Espero que en 2032 no hayas dejado de aprender a ser quien quieres ser.`;
+}
 updateProgress();lock();
