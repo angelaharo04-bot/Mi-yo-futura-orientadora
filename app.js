@@ -1014,3 +1014,9 @@ En 2026 todavía estoy aprendiendo a ser tú.
 Espero que en 2032 no hayas dejado de aprender a ser quien quieres ser.`;
 }
 updateProgress();lock();
+prompts.push([
+  'De dónde vengo y hacia dónde voy',
+  'Mi trayectoria y mi identidad profesional',
+  'Mi manera de entender la orientación no comienza en el MAES. Nace de mi propia trayectoria como estudiante, de haber recibido una orientación que recuerdo demasiado centrada en un test y de haber descubierto durante el grado en Pedagogía otras posibilidades de acompañar a las personas. Mis prácticas en un gabinete psicopedagógico despertaron mi interés por la evaluación, mientras que mi experiencia en Andaluza Formación Plus me permitió descubrir la conexión entre orientación, formación, tecnología y oportunidades profesionales. El máster me está ayudando a reinterpretar estas experiencias desde una mirada sociológica, psicológica y pedagógica. Ahora comprendo que orientar no consiste únicamente en evaluar o proporcionar información, sino también en cuestionar las desigualdades, reconocer las potencialidades y acompañar decisiones autónomas. Todavía necesito ganar seguridad y aprender a trasladar mis principios a situaciones reales. Mi horizonte profesional no es alcanzar la perfección, sino construir una práctica coherente con aquello en lo que creo.',
+  '¿Cómo puedo transformar mi propia trayectoria en una oportunidad para acompañar mejor al alumnado?'
+]);
