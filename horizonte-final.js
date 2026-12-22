@@ -186,3 +186,12 @@ characterData:true
 refresh();
 
 })();
+// Precarga de imágenes
+[
+  '38AD1168-8DB2-41AE-9698-F6756CFC008A.PNG',
+  '716E6339-2212-4384-9B78-1DE0C59D7EE9.png',
+  '80380D96-74C2-471F-A4D1-5042F762D8B6.png'
+].forEach(src => {
+  const img = new Image();
+  img.src = src;
+});
