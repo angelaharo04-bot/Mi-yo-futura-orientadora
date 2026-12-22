@@ -1026,3 +1026,20 @@ prompts.push([
 'Comprender el desarrollo humano me ha permitido reconocer que las necesidades educativas cambian a lo largo de la vida. Durante la infancia adquieren especial importancia la seguridad afectiva, el juego y la adquisición progresiva de competencias. En la adolescencia cobran relevancia la construcción de la identidad, el autoconcepto, la pertenencia al grupo y la toma de decisiones. Sin embargo, no quiero interpretar estas etapas como categorías rígidas ni reducir al alumnado a lo que se espera de su edad. Cada persona presenta una trayectoria singular, condicionada por sus experiencias, oportunidades y contextos. Como futura orientadora, quiero adoptar una mirada positiva y realista del desarrollo, reconociendo las potencialidades del alumnado sin invisibilizar sus dificultades. Especialmente en las transiciones educativas, considero fundamental ofrecer apoyos ajustados que favorezcan la autonomía, la participación y la confianza.',
 '¿Cómo puedo adaptar mi intervención orientadora al momento evolutivo de cada persona sin caer en etiquetas ni expectativas limitantes?'
 ]);
+files.push([
+'Orientar es trabajar en equipo',
+'Organización escolar y coordinación educativa.',
+'🏫',
+'Comprender la estructura organizativa del centro educativo y favorecer una intervención coordinada, participativa e inclusiva entre los diferentes agentes de la comunidad educativa.',
+[
+'Equipo directivo: organización, planificación y liderazgo pedagógico del centro.',
+'Departamento de Orientación: asesoramiento psicopedagógico, atención a la diversidad y orientación académica y profesional.',
+'Tutorías y equipos docentes: acompañamiento, seguimiento del alumnado y coordinación de la respuesta educativa.',
+'Claustro y Consejo Escolar: coordinación pedagógica y participación de la comunidad educativa, respectivamente.',
+'Familias y alumnado: participación activa en las decisiones que afectan a sus procesos educativos.',
+'Agentes externos: colaboración con servicios sociales, sanitarios y entidades comunitarias cuando sea necesario.',
+'Documentos institucionales: Proyecto Educativo, Plan de Convivencia y planificación de la acción tutorial y orientadora.',
+'Acuerdos de coordinación, responsables, calendario de actuaciones e indicadores de seguimiento.'
+],
+'El máster me ha permitido comprender que la orientación educativa no puede desarrollarse de manera aislada. Necesito conocer la estructura del centro, sus dinámicas organizativas y los cauces de participación y coordinación. Como futura orientadora, quiero contribuir a construir una cultura de colaboración en la que las decisiones sean compartidas y las necesidades del alumnado ocupen un lugar central. Mi función no será asumir todas las responsabilidades, sino asesorar, acompañar y trabajar junto a los demás profesionales para transformar la realidad educativa.'
+]);
