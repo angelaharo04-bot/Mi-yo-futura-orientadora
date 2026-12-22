@@ -678,7 +678,7 @@ h+=`
 <div class="folder-symbol">📂</div>
 <div>
 <h2>Orientación educativa</h2>
-<p>6 documentos de trabajo</p>
+<p>${files.length} documentos de trabajo</p>
 </div>
 </div>
 
